@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        .form{
+            border: 3px solid;
+            border-radius: 50px;
+            box-shadow: 10px 10px 10px;
+            width: 50%;
+            text-align: center;
+           position: relative;
+           left: 25%;
+        background-color: rgb(79, 131, 131);
+        }
+        body{
+          background-image: url(./image/wall.photo.avif);
+        }
+        h1{
+            text-align: center;
+            color: rgb(217, 255, 0);
+            text-decoration: underline;
+            transition: all 1s ease-in-out ;
+        }
+        h1:hover{
+            transform: scaleY(1.9);
+        }
+        h2{
+            text-decoration: underline;
+            color: rgb(0, 0, 0);
+        }
+        .container{
+            height: 200px;
+            
+            display: flex;
+        }
+        .one{
+            height:200px ;
+            width: 51%;
+            background-image: url(./image/tik6.photo.webp);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: 4px;
+            border-radius: 20px;
+            box-shadow: 5px 5px 5px;
+        }
+        .two{
+            height:200px ;
+            width: 51%;
+          background-image: url(./image/tik.2photo.avif);
+          background-repeat: no-repeat;
+          background-size: cover;
+          background-position: 4px;
+          border-radius: 20px;
+            box-shadow: 5px 5px 5px;
+
+
+
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+<div class="one">
+
+</div>
+<div class="two">
+
+</div>
+    </div>
+    <h1>Travel Agent Reservation Form</h1>
+    
+        
+    <div class="form">
+       
+           
+    <h2>Costomer Information</h2>
+   
+        
+    <form>
+       
+        
+        <label for="full name">Full Name:</label>
+        <input type="full name"placeholder="First" style="border: 2px solid ; color:rgb(2, 2, 2); border-radius: 10px; box-shadow: 5px 5px 5px black;" >
+        <label for="last name"></label>
+        <input type="last name"  placeholder="Last"  style="border: 2px solid; color:black; border-radius: 10px; box-shadow: 5px 5px 5px black;"><br> <br>
+        <label for="email adress">Email Adress:</label>
+        <input type="email" placeholder="Email" style="border: 2px solid; color: black; border-radius: 10px; box-shadow: 5px 5px 5px black;" >
+        <BR></BR>
+        <label for="number">Phone Number:</label>
+        <input type="number" placeholder="#####_#######"  style="border: 2px solid; color: rgb(0, 0, 0); border-radius: 10px; box-shadow: 5px 5px 5px black;">
+        <br><br><label for="family">You have family or Single:</label>
+        
+        <input type="radio" name="family" value="family">Family
+        <input type="radio" name="family" value="family">Single
+
+        <h2>TRAVEL DETAILS</h2>
+        <label for="dep date">Departure Date: </label>
+        <input type="date"  style="border: 2px solid; color:black; border-radius: 10px; box-shadow: 5px 5px 5px black;">
+        <label for="ret date">Return Date: </label> 
+        <input type="date"  style="border: 2px solid; color:black; border-radius: 10px; box-shadow: 5px 5px 5px black;">
+        <br><br><br>
+        <label for="time">Preferred Departure Time:</label>
+        <input type="time" style="border: 2px solid; color:black; border-radius: 10px; box-shadow: 5px 5px 5px black;" >
+        <label for="time">Preferred Return Time:</label>
+        <input type="time"  style="border: 2px solid; color:black; border-radius: 10px; box-shadow: 5px 5px 5px black;">
+        <h2>Distination Details</h2>
+        <label for="city">Distination City/Country:</label>
+        <input type="text" placeholder="Your City Name"  style="border: 2px solid; color:black; border-radius: 10px; box-shadow: 5px 5px 5px black;"><br><br>
+       <label for="feedback">Write Down your feedback</label><br><br>
+       <textarea  style="border: 2px solid; color:black; border-radius: 10px; box-shadow: 5px 5px 5px black;"> </textarea> <br>
+       <input type="submit" value="submit"  style="border: 2px solid; color:black; border-radius: 10px; box-shadow: 5px 5px 5px black;">
+    
+    </form>
+
+</div>
+
+</body>
+</html>
